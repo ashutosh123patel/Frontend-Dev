@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+    <style>
+        .error { border: 2px solid red; }
+        .success { border: 2px solid green; }
+        .msg { font-size: 13px; color: red; }
+    </style>
+</head>
+<body>
+
+    <h2>Login Form</h2>
+
+    <form id="loginForm">
+
+        <input type="text" id="username" placeholder="Username"><br>
+        <span id="userMsg" class="msg"></span><br>
+
+        <input type="password" id="password" placeholder="Password"><br>
+        <span id="passMsg" class="msg"></span><br>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <h3 id="output"></h3>
+
+    <script src="Q7_LoginFormValidation.js"></script>
+</body>
+</html>
