@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Product List Manager</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f1f1;
+            display: flex;
+            justify-content: center;
+            padding-top: 40px;
+        }
+        .box {
+            width: 350px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        ul {
+            padding: 0;
+            margin-top: 15px;
+        }
+        li {
+            list-style: none;
+            background: #eee;
+            padding: 10px;
+            margin-top: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        button {
+            margin-left: 8px;
+        }
+        .editing {
+            background: #d7f5ff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h2>Product List Manager</h2>
+        <input type="text" id="productInput" placeholder="Enter product name">
+        <button id="addBtn">Add</button>
+        <ul id="productList"></ul>
+    </div>
+
+    <script src="Ques1_DynamicProductListManager.js"></script>
+</body>
+</html>

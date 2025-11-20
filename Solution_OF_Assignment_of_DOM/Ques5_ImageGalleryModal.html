@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery Modal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 120px);
+            gap: 15px;
+        }
+        .gallery img {
+            width: 120px;
+            height: 100px;
+            cursor: pointer;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        #modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            display: none;
+            justify-content: center;
+            align-items: center;
+        }
+        #modalContent {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        #modalContent img {
+            width: 350px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="gallery">
+        <img src="https://picsum.photos/id/101/200" class="img">
+        <img src="https://picsum.photos/id/102/200" class="img">
+        <img src="https://picsum.photos/id/103/200" class="img">
+        <img src="https://picsum.photos/id/104/200" class="img">
+        <img src="https://picsum.photos/id/105/200" class="img">
+        <img src="https://picsum.photos/id/106/200" class="img">
+    </div>
+
+    <div id="modal">
+        <div id="modalContent">
+            <img id="modalImg">
+        </div>
+    </div>
+
+    <script src="Ques5_ImageGalleryModal.js"></script>
+</body>
+</html>

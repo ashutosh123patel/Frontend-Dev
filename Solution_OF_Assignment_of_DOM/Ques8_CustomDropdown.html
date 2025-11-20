@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Dropdown</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            padding-top: 40px;
+        }
+        .dropdown {
+            position: relative;
+            width: 200px;
+        }
+        #dropBtn {
+            width: 100%;
+            padding: 12px;
+            background: white;
+            border: 2px solid #555;
+            cursor: pointer;
+            text-align: left;
+        }
+        #options {
+            position: absolute;
+            width: 100%;
+            background: white;
+            border: 2px solid #555;
+            border-top: none;
+            display: none;
+            z-index: 10;
+        }
+        .option {
+            padding: 10px;
+            cursor: pointer;
+        }
+        .option:hover {
+            background: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dropdown">
+        <button id="dropBtn">Select Option</button>
+        <div id="options">
+            <div class="option">Option 1</div>
+            <div class="option">Option 2</div>
+            <div class="option">Option 3</div>
+        </div>
+    </div>
+
+    <script src="Ques8_CustomDropdown.js"></script>
+</body>
+</html>
