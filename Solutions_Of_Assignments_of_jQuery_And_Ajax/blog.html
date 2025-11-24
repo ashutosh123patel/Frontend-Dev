@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Blog Posts</title>
+
+    <style>
+        body { font-family: Arial; }
+        main { max-width: 800px; margin: 40px auto; }
+        .post { padding: 15px; border: 1px solid #ccc; margin: 12px 0; }
+        .highlight { background: #fff7d1; }
+        .tag { font-size: 12px; padding: 3px 6px; background: #dde7ff; margin-right: 5px; display: inline-block; }
+        #keywords { margin-top: 20px; }
+        button { padding: 8px 14px; margin-right: 10px; }
+    </style>
+</head>
+
+<body>
+
+<main>
+    <h1>Blog Admin Panel</h1>
+
+    <section>
+        <button id="add-post">Add New Post</button>
+        <button id="prepend-featured">Prepend Featured Post</button>
+        <button id="remove-last">Remove Last Post</button>
+    </section>
+
+    <section id="post-list">
+        <article class="post">
+            <h2>Welcome to My Blog</h2>
+            <p>This is the first sample post.</p>
+        </article>
+
+        <article class="post">
+            <h2>Learning jQuery is Fun</h2>
+            <p>jQuery helps simplify events and DOM manipulation.</p>
+        </article>
+    </section>
+
+    <input type="text" id="keywords" placeholder="Highlight posts with keyword...">
+</main>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="blog.js"></script>
+</body>
+</html>

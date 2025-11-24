@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive FAQ</title>
+
+    <style>
+        .faq-box { max-width: 600px; margin: 40px auto; }
+        .question { font-size: 18px; padding: 12px; cursor: pointer; }
+        .question:hover { color: blue; }
+        .answer { display: none; padding: 10px 20px; }
+        .highlight { background: #f0ffe0; }
+        input { padding: 5px; width: 95%; }
+    </style>
+</head>
+
+<body>
+    <main class="faq-box">
+        <h1>FAQ Section</h1>
+
+        <section class="faq-item">
+            <h3 class="question">What is jQuery?</h3>
+            <div class="answer">
+                jQuery is a JavaScript library.
+                <br><input type="text" placeholder="Type here">
+            </div>
+        </section>
+
+        <section class="faq-item">
+            <h3 class="question">What is AJAX?</h3>
+            <div class="answer">
+                AJAX is used for asynchronous web requests.
+                <br><input type="text" placeholder="Type here">
+            </div>
+        </section>
+
+        <section class="faq-item">
+            <h3 class="question">Why use jQuery?</h3>
+            <div class="answer">
+                It simplifies DOM manipulation.
+                <br><input type="text" placeholder="Type here">
+            </div>
+        </section>
+
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="faq.js"></script>
+</body>
+</html>

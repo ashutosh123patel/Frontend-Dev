@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Offer Banners</title>
+
+    <style>
+        .banner-container { width: 600px; margin: 40px auto; text-align: center; }
+        .banner { padding: 20px; background: #ffe0b3; border: 1px solid #cc8b00; margin-bottom: 15px; display: none; }
+        .controls button { margin: 5px; padding: 10px 15px; }
+    </style>
+</head>
+
+<body>
+
+<main class="banner-container">
+    <h1>Special Offers</h1>
+
+    <div class="banner" id="banner1">50% Off on Electronics!</div>
+    <div class="banner" id="banner2"> Buy 1 Get 1 Free on Clothing!</div>
+    <div class="banner" id="banner3"> Flat 30% Off on Home Decor!</div>
+
+    <section class="controls">
+        <button id="hide">Hide</button>
+        <button id="show">Show</button>
+        <button id="slide">Slide Up/Down</button>
+        <button id="fade">Fade In/Out</button>
+    </section>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="offer.js"></script>
+
+</body>
+</html>

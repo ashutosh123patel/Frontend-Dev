@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Subscription Panel</title>
+
+    <style>
+        body { font-family: Arial, sans-serif; }
+        main { max-width: 600px; margin: 40px auto; }
+        .topic { padding: 10px; border: 1px solid #ccc; margin: 8px 0; display: flex; justify-content: space-between; }
+        .subscribed { background: #e0ffe0; }
+        #success-msg { margin-top: 15px; font-weight: bold; display: none; }
+        button { padding: 6px 12px; margin-right: 5px; }
+    </style>
+</head>
+
+<body>
+
+<main>
+    <h1>Subscription Panel</h1>
+
+    <div id="topics">
+        <div class="topic" data-topic="Sports">
+            <span>Sports</span>
+            <button class="subscribe-btn">Subscribe</button>
+            <button class="unsubscribe-btn">Unsubscribe</button>
+        </div>
+
+        <div class="topic" data-topic="Technology">
+            <span>Technology</span>
+            <button class="subscribe-btn">Subscribe</button>
+            <button class="unsubscribe-btn">Unsubscribe</button>
+        </div>
+    </div>
+
+    <section>
+        <input type="text" id="new-topic" placeholder="New Topic Name">
+        <button id="add-topic">Add Topic</button>
+        <button id="remove-topic">Remove Topic</button>
+    </section>
+
+    <div id="success-msg"></div>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="subscription.js"></script>
+</body>
+</html>

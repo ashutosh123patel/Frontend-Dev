@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Highlight</title>
+    <link rel="stylesheet" href="product.css">
+    <style>
+        .product-list { display: flex; gap: 20px; }
+        .product { padding: 15px; border: 1px solid #ccc; width: 180px; cursor: pointer; position: relative; }
+        .highlight { background: #f0ffe0; }
+        .details { display: none; font-size: 14px; margin-top: 8px; }
+        .favorite { font-size: 20px; cursor: pointer; position: absolute; top: 5px; right: 10px; }
+        .selected { color: red; }
+        .discount { border: 2px solid green; }
+    </style>
+</head>
+<body>
+
+<main>
+    <h1>Products</h1>
+
+    <section class="product-list">
+
+        <div class="product" data-stock="in" data-discount="yes">
+            <span class="favorite"></span>
+            <h3>Product A</h3>
+            <p class="details">Extra details about Product A</p>
+        </div>
+
+        <div class="product" data-stock="out">
+            <span class="favorite"></span>
+            <h3>Product B</h3>
+            <p class="details">Extra details about Product B</p>
+        </div>
+
+        <div class="product" data-stock="in" data-discount="yes">
+            <span class="favorite"></span>
+            <h3>Product C</h3>
+            <p class="details">Extra details about Product C</p>
+        </div>
+
+        <div class="product" data-stock="in">
+            <span class="favorite"></span>
+            <h3>Product D</h3>
+            <p class="details">Extra details about Product D</p>
+        </div>
+
+    </section>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="product.js"></script>
+
+</body>
+</html>

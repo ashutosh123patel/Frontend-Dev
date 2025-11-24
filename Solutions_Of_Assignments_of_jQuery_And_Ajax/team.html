@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Members Directory</title>
+
+    <style>
+        body { font-family: Arial, sans-serif; }
+        main { max-width: 900px; margin: 30px auto; }
+        .department { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; }
+        .dept-title { cursor: pointer; margin-bottom: 10px; }
+        .members { padding-left: 10px; }
+        .employee-card { border: 1px solid #ddd; padding: 10px; margin: 8px 0; }
+        .manager { font-weight: bold; cursor: pointer; }
+        .direct-reports { margin-left: 20px; }
+        .contact { display: none; font-size: 14px; margin-top: 5px; }
+        .highlight-report { background: #e0f4ff; }
+        .dept-highlight .employee-card { background: #f7ffe0; }
+        .random-selected { border: 2px solid #007bff; }
+        .sibling-highlight { background: #ffe0e0; }
+        .controls { margin-bottom: 20px; }
+        .controls button { margin-right: 10px; padding: 6px 12px; }
+    </style>
+</head>
+<body>
+
+<main>
+    <header>
+        <h1>Team Members Directory</h1>
+    </header>
+
+    <section class="controls">
+        <button id="random-siblings">Highlight Random Employee's Siblings</button>
+        <button id="toggle-all-teams">Collapse/Expand All Teams</button>
+    </section>
+
+    <section class="department" data-dept="Engineering">
+        <h2 class="dept-title">Engineering Department</h2>
+        <div class="members">
+            <article class="employee-card manager-card">
+                <div class="manager">Rahul Sharma (Manager)</div>
+                <div class="contact">Email: rahul@company.com | Ext: 101</div>
+                <div class="direct-reports">
+                    <div class="employee-card employee">
+                        <div class="employee-name">Amit Verma</div>
+                        <div class="contact">Email: amit@company.com | Ext: 201</div>
+                    </div>
+                    <div class="employee-card employee">
+                        <div class="employee-name">Neha Gupta</div>
+                        <div class="contact">Email: neha@company.com | Ext: 202</div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="employee-card employee">
+                <div class="employee-name">Sanjay Kumar</div>
+                <div class="contact">Email: sanjay@company.com | Ext: 203</div>
+            </article>
+        </div>
+    </section>
+
+    <section class="department" data-dept="Sales">
+        <h2 class="dept-title">Sales Department</h2>
+        <div class="members">
+            <article class="employee-card manager-card">
+                <div class="manager">Priya Singh (Manager)</div>
+                <div class="contact">Email: priya@company.com | Ext: 102</div>
+                <div class="direct-reports">
+                    <div class="employee-card employee">
+                        <div class="employee-name">Ravi Patel</div>
+                        <div class="contact">Email: ravi@company.com | Ext: 301</div>
+                    </div>
+                    <div class="employee-card employee">
+                        <div class="employee-name">Kiran Das</div>
+                        <div class="contact">Email: kiran@company.com | Ext: 302</div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <small>Team Directory Demo</small>
+    </footer>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="team.js"></script>
+</body>
+</html>

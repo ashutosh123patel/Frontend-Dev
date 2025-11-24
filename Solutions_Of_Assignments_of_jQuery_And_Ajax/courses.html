@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Courses</title>
+
+    <style>
+        body { font-family: Arial; }
+        main { max-width: 700px; margin: 40px auto; }
+        .course { padding: 10px; border: 1px solid #ccc; margin: 8px 0; }
+        #count { margin-top: 10px; font-weight: bold; }
+    </style>
+</head>
+
+<body>
+
+<main>
+    <h1>Course Search</h1>
+
+    <input type="text" id="search" placeholder="Search Courses..." />
+
+    <div id="courses">
+        <div class="course">Web Development Bootcamp</div>
+        <div class="course">Python for Data Science</div>
+        <div class="course">Machine Learning Basics</div>
+        <div class="course">Full Stack JavaScript</div>
+        <div class="course">React for Beginners</div>
+        <div class="course">Cyber Security Essentials</div>
+    </div>
+
+    <div id="count"></div>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="courses.js"></script>
+</body>
+</html>
