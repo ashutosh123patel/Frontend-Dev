@@ -1,0 +1,17 @@
+{
+  "users": [
+    { "id": 1, "name": "Rahul" },
+    { "id": 2, "name": "Pooja" },
+    { "id": 3, "name": "Amit" }
+  ],
+  "orders": [
+    { "id": 1, "amount": 299 },
+    { "id": 2, "amount": 499 }
+  ],
+  "products": [
+    { "id": 1, "name": "Laptop" },
+    { "id": 2, "name": "Mobile" },
+    { "id": 3, "name": "Keyboard" },
+    { "id": 4, "name": "Mouse" }
+  ]
+}

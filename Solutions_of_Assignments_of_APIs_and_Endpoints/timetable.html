@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Timetable Viewer</title>
+
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    select { padding: 10px; margin-bottom: 20px; }
+    .class-box { padding: 12px; border: 1px solid #ccc; margin-bottom: 10px; }
+    #msg { margin-top: 15px; font-weight: bold; }
+  </style>
+</head>
+
+<body>
+
+  <h1>Timetable Viewer</h1>
+
+  <select id="day">
+    <option value="">Select Day</option>
+    <option>Monday</option>
+    <option>Tuesday</option>
+    <option>Wednesday</option>
+    <option>Thursday</option>
+    <option>Friday</option>
+    <option>Saturday</option>
+  </select>
+
+  <div id="list"></div>
+  <div id="msg"></div>
+
+  <script src="timetable.js"></script>
+</body>
+</html>
